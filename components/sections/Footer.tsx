@@ -1,5 +1,4 @@
 import { business } from '@/lib/business'
-import { IS_LIVE } from '@/lib/site'
 import { Logo } from '@/components/Logo'
 
 /** Instagram glyph from Simple Icons (CC0). */
@@ -68,7 +67,6 @@ export default function Footer() {
       </div>
       <div className="wrap mt-12 border-t border-rubber-line pt-6 text-label text-muted-on-ink">
         <p>© 2026 train.</p>
-        {IS_LIVE ? null : <p className="mt-2">Concept preview by Lee Enterprises Unlimited.</p>}
         <p className="mt-2">
           Built and operated by{" "}
           <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
